@@ -176,6 +176,11 @@ header .area{margin-left:auto;font-size:.75rem;color:var(--ink-2)}
 .price-wrap{overflow-x:auto;margin-top:18px}
 .nofee{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0}
 .nofee span{font-size:.8rem;font-weight:700;color:var(--line-dark);background:var(--accent-soft);border-radius:999px;padding:5px 10px}
+.paybox{margin-top:22px;padding:14px 14px 16px;background:#fff;border:1px solid var(--rule);border-radius:10px}
+.pay-h{margin:0 0 10px;font-size:.85rem;font-weight:700;color:var(--ink);text-align:center}
+.pay{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pay li{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;background:var(--accent-soft);border-radius:8px;font-size:.82rem;font-weight:700;color:var(--line-dark);text-align:center;line-height:1.3}
+.pay svg{width:26px;height:26px;fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .price-nofee{margin:20px 0 0;padding:14px 16px;border:2px solid var(--line);border-radius:10px;background:#fff;font-size:.88rem;color:var(--ink-2);line-height:1.6}
 .price-nofee b{display:block;font-size:1.05rem;color:var(--line-dark)}
 .cmp-wrap{margin-top:20px}
@@ -448,6 +453,14 @@ footer{padding-block:24px;text-align:center;font-size:.75rem;color:var(--ink-2)}
         <tr><th>2名</th><td>4,400円</td><td>5,500円</td></tr>
         <tr><th>3名以上</th><td>4,000円</td><td>5,000円</td></tr>
       </table>
+    </div>
+    <div class="paybox">
+      <p class="pay-h">お支払い方法</p>
+      <ul class="pay">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>現金</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>クレジット<br>カード</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/></svg>口座振込</li>
+      </ul>
     </div>
     <p class="price-nofee"><b>入会金0円・契約期間の縛りなし</b>月会費以外の費用はかかりません。続けるかどうかは、月ごとに決められます。</p>
     <p class="small">デイタイムは9:00〜、ナイトタイムは18:00〜のご利用です。料金はすべて税込。体験時にお体の状態と通い方を伺ったうえで、合うプランをご提案します。</p>  </div>
