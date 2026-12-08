@@ -63,7 +63,7 @@ header .area{margin-left:auto;font-size:.75rem;color:var(--ink-2)}
 
 /* hero */
 .hero{position:relative;padding:0}
-.hero-img{width:100%;aspect-ratio:7/8;object-fit:cover;object-position:50% 100%}
+.hero-img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 72%}
 .hero-body{padding-block:22px 28px}
 .hero-media{position:relative}
 .hero-tel{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 12px;color:#fff;pointer-events:none;
@@ -184,6 +184,12 @@ header .area{margin-left:auto;font-size:.75rem;color:var(--ink-2)}
 .pay svg{width:26px;height:26px;fill:none;stroke:var(--line);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .price-nofee{margin:20px 0 0;padding:14px 16px;border:2px solid var(--line);border-radius:10px;background:#fff;font-size:.88rem;color:var(--ink-2);line-height:1.6}
 .price-nofee b{display:block;font-size:1.05rem;color:var(--line-dark)}
+.quick{margin-top:18px;border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:#fff}
+.quick-h{margin:0 0 6px;font-weight:700;font-size:.85rem;color:var(--line-dark)}
+.quick dl{margin:0;display:grid;grid-template-columns:1fr;gap:6px}
+.quick dl div{display:grid;grid-template-columns:8.2em 1fr;gap:8px;font-size:.85rem;line-height:1.5;padding-top:6px;border-top:1px dashed var(--rule)}
+.quick dt{font-weight:700}
+.quick dd{margin:0;color:var(--ink-2)}
 .cmp-wrap{margin-top:20px}
 table.cmp{table-layout:fixed;font-size:.85rem;border-collapse:separate;border-spacing:0}
 table.cmp th{width:22%;text-align:left;font-weight:700;padding:12px 6px;border-bottom:1px solid var(--rule);color:var(--ink)}
@@ -260,12 +266,6 @@ footer{padding-block:24px;text-align:center;font-size:.75rem;color:var(--ink-2)}
   <div class="wrap hero-body">
     <p class="eyebrow">東大阪のパーソナルジム</p>
     <h1><em>理学療法士</em>本人が、<br>毎回マンツーマンで担当</h1>
-    <p class="lead">病院勤務7年、年間1,800本のセッションを担当する理学療法士が、毎回その日の体の状態を確かめてからメニューを決めます。運動が初めての方、体に不安がある方もご相談ください。</p>
-    <ul class="points">
-      <li><b>担当は毎回、理学療法士本人</b><span>一人運営なので、担当は変わりません</span></li>
-      <li><b>トレーニングと整体を同じ人に</b><span>整体30分を付けられるコースあり</span></li>
-      <li><b>その日の体調でメニューを調整</b><span>疲れた日はストレッチ中心にも</span></li>
-    </ul>
     <ul class="facts">
       <li class="wide"><span class="fh">月4回プラン（9:00〜）</span><span class="fb"><span class="num">26,400<small>円/月</small></span><span class="note">1回あたり6,600円・税込｜月8回なら1回6,000円</span></span></li>
       <li><span class="fh">無料体験</span><span class="fb"><span class="num">0<small>円</small></span><span class="note">50分・食事アドバイス付き</span></span></li>
@@ -273,9 +273,43 @@ footer{padding-block:24px;text-align:center;font-size:.75rem;color:var(--ink-2)}
     </ul>
     <p class="nofee"><span>入会金 0円</span><span>契約期間の縛りなし</span><span>月会費以外の費用なし</span></p>
     <a class="cta" href="https://line.me/R/ti/p/@505yjbva" data-cta="hero_line">LINEで無料体験を予約 <small>（1分）</small></a>
-    <p class="cta-note">友だち追加後、ボタンを押すだけで予約に進めます。体験後の勧誘はありません</p>
+    <p class="cta-note">友だち追加後、ボタンを押すだけで予約に進めます</p>
+    <div class="quick">
+      <p class="quick-h">体験前によく聞かれること</p>
+      <dl>
+        <div><dt>支払い方法は？</dt><dd>現金・クレジットカード・口座振込</dd></div>
+        <div><dt>入会金・縛りは？</dt><dd>入会金0円・契約期間の縛りなし</dd></div>
+        <div><dt>体験後の勧誘は？</dt><dd>ありません。ご自宅でゆっくりご検討ください</dd></div>
+      </dl>
+    </div>
+    <p class="lead">病院勤務7年、年間1,800本のセッションを担当する理学療法士が、毎回その日の体の状態を確かめてからメニューを決めます。運動が初めての方、体に不安がある方もご相談ください。</p>
+    <ul class="points">
+      <li><b>担当は毎回、理学療法士本人</b><span>一人運営なので、担当は変わりません</span></li>
+      <li><b>トレーニングと整体を同じ人に</b><span>整体30分を付けられるコースあり</span></li>
+      <li><b>その日の体調でメニューを調整</b><span>疲れた日はストレッチ中心にも</span></li>
+    </ul>
   </div>
 </div>
+
+<!-- 3.3 比較 -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">ほかのジムとの違い</p>
+    <h2>一般的なパーソナルジムと、<br>ここが違います</h2>
+    <div class="cmp-wrap">
+      <table class="cmp">
+        <tr><th></th><td class="me">J-fit</td><td class="other">一般的な<br>パーソナルジム</td></tr>
+        <tr><th>担当</th><td class="me"><b>毎回<br>理学療法士本人</b></td><td class="other">担当が<br>交代することも</td></tr>
+        <tr><th>整体</th><td class="me"><b>同じ人に受けられる</b></td><td class="other">別のお店に通う</td></tr>
+        <tr><th>メニュー</th><td class="me"><b>その日の体を<br>見て決める</b></td><td class="other">決まった<br>プログラム</td></tr>
+        <tr><th>入会金</th><td class="me"><b>0円</b></td><td class="other">1〜5万円<br>かかることが多い</td></tr>
+        <tr><th>契約</th><td class="me"><b>縛りなし・月ごと</b></td><td class="other">2か月〜の<br>コース制が多い</td></tr>
+        <tr><th>駐車場</th><td class="me"><b>敷地内に無料</b></td><td class="other">駐車場なしが<br>多い</td></tr>
+      </table>
+    </div>
+    <a class="cta" href="https://line.me/R/ti/p/@505yjbva" data-cta="cmp_line">LINEで無料体験を予約 <small>（1分）</small></a>
+  </div>
+</section>
 
 <!-- 2. 悩み別 -->
 <section class="alt">
@@ -339,25 +373,6 @@ footer{padding-block:24px;text-align:center;font-size:.75rem;color:var(--ink-2)}
         <h3>運動未経験の方も歓迎です</h3>
         <p>「何から始めればいいか分からない」という方こそ、最初の1回でやり方からお伝えします。</p>
       </figure>
-    </div>
-  </div>
-</section>
-
-<!-- 3.3 比較 -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow">ほかのジムとの違い</p>
-    <h2>一般的なパーソナルジムと、<br>ここが違います</h2>
-    <div class="cmp-wrap">
-      <table class="cmp">
-        <tr><th></th><td class="me">J-fit</td><td class="other">一般的な<br>パーソナルジム</td></tr>
-        <tr><th>担当</th><td class="me"><b>毎回<br>理学療法士本人</b></td><td class="other">担当が<br>交代することも</td></tr>
-        <tr><th>整体</th><td class="me"><b>同じ人に受けられる</b></td><td class="other">別のお店に通う</td></tr>
-        <tr><th>メニュー</th><td class="me"><b>その日の体を<br>見て決める</b></td><td class="other">決まった<br>プログラム</td></tr>
-        <tr><th>入会金</th><td class="me"><b>0円</b></td><td class="other">1〜5万円<br>かかることが多い</td></tr>
-        <tr><th>契約</th><td class="me"><b>縛りなし・月ごと</b></td><td class="other">2か月〜の<br>コース制が多い</td></tr>
-        <tr><th>駐車場</th><td class="me"><b>敷地内に無料</b></td><td class="other">駐車場なしが<br>多い</td></tr>
-      </table>
     </div>
   </div>
 </section>
